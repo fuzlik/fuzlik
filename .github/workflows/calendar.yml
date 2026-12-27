@@ -1,0 +1,46 @@
+name: Update spider calendar
+on:
+  schedule:
+    - cron: '27 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/calendar.mjs
+      - .github/workflows/calendar.yml
+
+concurrency:
+  group: profile-calendar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  calendar:
+    if: github.repository == 'fuzlik/fuzlik' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read public contributions as a signed-out visitor
+        run: |
+          curl -q --fail --silent --show-error --location --compressed \
+            --retry 3 --max-time 25 https://github.com/users/fuzlik/contributions \
+            --output "$RUNNER_TEMP/public-calendar.html"
+          node .github/scripts/calendar.mjs "$RUNNER_TEMP/public-calendar.html" "$RUNNER_TEMP/calendar.svg"
+      - name: Update only the generated SVG on the activity branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/contents/calendar.svg"
+          old=$(gh api "$endpoint?ref=activity" --jq .sha)
+          if [ "$old" = "$(git hash-object "$RUNNER_TEMP/calendar.svg")" ]; then
+            echo "Calendar is already current"
+            exit 0
+          fi
+          jq -n --arg sha "$old" --arg content "$(base64 -w0 "$RUNNER_TEMP/calendar.svg")" \
+            '{branch:"activity",message:"Update public activity calendar",sha:$sha,content:$content}' |
+            gh api --method PUT "$endpoint" --input - --jq .content.html_url

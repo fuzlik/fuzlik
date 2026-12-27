@@ -8,3 +8,5 @@
 ![Паучок поймал баг. +100 XP](./assets/caught.svg)
 
 </details>
+
+![Красный паук собирает зелёные клетки календаря публичной активности](https://raw.githubusercontent.com/fuzlik/fuzlik/activity/calendar.svg)
