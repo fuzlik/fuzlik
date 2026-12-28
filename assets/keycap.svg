@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 576" width="1536" height="576" role="img" aria-labelledby="name desc">
 <title id="name">fuzlik — дизайн и код</title>
-<desc id="desc">Паучок на нити вместо точки над i. Рядом красная клавиша Command с пружиной и прозрачным переключателем.</desc>
+<desc id="desc">Красная точка над i загорается при нажатии механической клавиши Command.</desc>
 <style>
 @media (prefers-reduced-motion:no-preference) {
  .cap{animation:type 6s infinite}
  .coil{animation:compress 6s infinite;transform-origin:1144px 404px}
- .spider{animation:bounce 6s infinite;transform-origin:0 0}
+ .dot{animation:light 6s infinite}
  .halo{animation:led 6s infinite}
 }
 @keyframes type{0%,55%,77%,100%{transform:translateY(0)}27%{transform:translateY(-8px)}59%,61%{transform:translateY(57px)}65%{transform:translateY(-5px)}69%{transform:translateY(3px)}}
 @keyframes compress{0%,55%,77%,100%{transform:scaleY(1)}27%{transform:scaleY(1.05)}59%,61%{transform:scaleY(.66)}65%{transform:scaleY(1.03)}69%{transform:scaleY(.98)}}
 @keyframes led{0%,55%,77%,100%{opacity:.18}59%,62%{opacity:1}67%{opacity:.4}}
-@keyframes bounce{0%,58%,84%,100%{transform:translateY(0)}61%{transform:translateY(6px)}66%{transform:translateY(-32px)}73%{transform:translateY(3px)}78%{transform:translateY(-4px)}}
+@keyframes light{0%,55%,74%,100%{fill:#ff482d}59%,62%{fill:#fff6da}67%{fill:#ff8054}}
 </style>
 <defs><clipPath id="frame"><rect width="1536" height="576" rx="34"/></clipPath>
 <linearGradient id="ground" x2="92%" y2="100%"><stop offset="0%" stop-color="#16191f"/><stop offset="50%" stop-color="#080a0f"/><stop offset="100%" stop-color="#0a0c11"/></linearGradient>
@@ -369,21 +369,8 @@
 <path d="M268 53H395V88L332 153H396V193H265V159L329 92H268Z"/>
 <path d="M409 0H458V193H409Z M476 53H525V193H476Z M543 0H592V101L631 53H690L637 112L692 193H634L602 144L592 155V193H543Z"/>
 </g>
-<g transform="translate(602.5 176)" >
-<g class="spider">
-<path d="M0 -240V-19" fill="none" stroke="#dedee5" stroke-width="1.7" opacity="0.75"/>
-<g transform="scale(.96) rotate(180)" stroke-linecap="round" stroke-linejoin="round">
-<g transform="scale(-1 1)" >
-<path d="M0 1L-14 -12L-11 -26L-6 -33 M0 1L-23 -7L-29 -22L-25 -29 M0 1L-26 8L-32 19L-29 30 M0 1L-19 14L-19 27L-12 36" fill="none" stroke="#ff482d" stroke-width="3"/>
-</g>
-<g transform="scale(1 1)" >
-<path d="M0 1L-14 -12L-11 -26L-6 -33 M0 1L-23 -7L-29 -22L-25 -29 M0 1L-26 8L-32 19L-29 30 M0 1L-19 14L-19 27L-12 36" fill="none" stroke="#ff482d" stroke-width="3"/>
-</g>
-<path d="M0 1L9 14L0 30L-9 14Z M0 0L-6 -9L0 -16L6 -9Z" fill="#ff482d" stroke="#ff482d" stroke-width="1"/>
-<path d="M0 8L4 14L0 23L-4 14Z" fill="#161619"/>
-</g>
-</g>
-</g>
+<circle cx="602.51" cy="185" r="24.5" fill="#ff482d" class="dot"/>
+<circle cx="602.51" cy="185" r="56" fill="url(#redglow)" class="halo" opacity=".18"/>
 <g transform="translate(102 412) scale(1.26)" fill="none" stroke="#babec6" stroke-width="2.7">
 <path transform="translate(0 0)" d="M1 0H7Q15 0 15 9V12Q15 21 7 21H1Z"/>
 <path transform="translate(26 0)" d="M15 0H1V21H15M1 10H13"/>

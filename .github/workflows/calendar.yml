@@ -1,4 +1,4 @@
-name: Update spider calendar
+name: Update public activity calendar
 on:
   schedule:
     - cron: '27 2 * * *'
