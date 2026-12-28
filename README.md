@@ -16,7 +16,7 @@
 </a>
 </p>
 
-<strong><a href="https://github.com/fuzlik/keyron-desk/releases/download/v2.0/Keyron-Desk-2.0-arm64.dmg">Скачать для Mac ↓</a></strong> &nbsp;·&nbsp; <a href="https://github.com/fuzlik/keyron-desk/releases/tag/v2.0">Установка</a> &nbsp;·&nbsp; <a href="https://github.com/fuzlik/keyron-desk/blob/main/docs/guide.md">Руководство</a>
+<strong><a href="https://github.com/fuzlik/keyron-desk/releases/download/v2.0/Keyron-Desk-2.0-arm64.dmg">Скачать DMG ↓</a></strong>&nbsp;· <a href="https://github.com/fuzlik/keyron-desk/releases/tag/v2.0">Установка</a>&nbsp;· <a href="https://github.com/fuzlik/keyron-desk/blob/main/docs/guide.md">Справка</a>
 
 <!-- showcase:end -->
 

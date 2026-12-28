@@ -16,9 +16,9 @@
       "#ad85ff"
     ],
     "links": {
-      "Скачать для Mac ↓": "https://github.com/fuzlik/keyron-desk/releases/download/v2.0/Keyron-Desk-2.0-arm64.dmg",
+      "Скачать DMG ↓": "https://github.com/fuzlik/keyron-desk/releases/download/v2.0/Keyron-Desk-2.0-arm64.dmg",
       "Установка": "https://github.com/fuzlik/keyron-desk/releases/tag/v2.0",
-      "Руководство": "https://github.com/fuzlik/keyron-desk/blob/main/docs/guide.md"
+      "Справка": "https://github.com/fuzlik/keyron-desk/blob/main/docs/guide.md"
     }
   }
 ]

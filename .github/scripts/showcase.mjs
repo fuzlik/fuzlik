@@ -103,7 +103,7 @@ function project(p) {
 </a>
 </p>
 
-${links.join(' &nbsp;·&nbsp; ')}`;
+${links.join('&nbsp;· ')}`;
 }
 
 const [start,end]=['<!-- showcase:start -->','<!-- showcase:end -->'];
