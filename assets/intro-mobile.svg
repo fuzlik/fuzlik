@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="350" viewBox="0 0 520 350" role="img" aria-labelledby="name description">
+<title id="name">fuzlik</title>
+<desc id="description">Рисую интерфейсы в Figma и превращаю их в приложения.</desc>
+<style>
+@keyframes lift{0%,100%{transform:translateY(4px) rotate(0)}50%{transform:translateY(-9px) rotate(3deg)}}
+@keyframes pulse{0%,44%,65%,100%{fill:#ff482d}52%{fill:#ffc2ac}}
+@media (prefers-reduced-motion:no-preference){.float{animation:lift 8s ease-in-out infinite}.dot{animation:pulse 8s ease-in-out infinite}}
+</style>
+<defs>
+<clipPath id="frame"><rect width="520" height="350" rx="27"/></clipPath>
+<radialGradient id="warm"><stop stop-color="#ff491d" stop-opacity=".26"/><stop offset="1" stop-color="#f42b14" stop-opacity="0"/></radialGradient>
+<radialGradient id="cool"><stop stop-color="#3a67e9" stop-opacity=".25"/><stop offset="1" stop-color="#486ef8" stop-opacity="0"/></radialGradient>
+<linearGradient id="tile" x2=".32" y2="1"><stop stop-color="#434449"/><stop offset="1" stop-color="#0f1014"/></linearGradient>
+<linearGradient id="stroke" x2=".3" y2="1"><stop stop-color="#a1a1ab"/><stop offset="1" stop-color="#393939"/></linearGradient>
+<linearGradient id="blue" x2=".32" y2="1"><stop stop-color="#88baff"/><stop offset="1" stop-color="#244aff"/></linearGradient>
+<linearGradient id="amber" x2=".1" y2="1"><stop stop-color="#fff5c3"/><stop offset="1" stop-color="#ff7f22"/></linearGradient>
+<linearGradient id="top" x2="92%" y2="100%"><stop offset="0%" stop-color="#ff8263"/><stop offset="23%" stop-color="#ff5537"/><stop offset="61%" stop-color="#ff3819"/><stop offset="100%" stop-color="#ed120b"/></linearGradient>
+<linearGradient id="shell" ><stop offset="0%" stop-color="#b31b18"/><stop offset="1.9%" stop-color="#e92916"/><stop offset="4%" stop-color="#e61e0b"/><stop offset="25%" stop-color="#bb0a05"/><stop offset="29%" stop-color="#c21610"/><stop offset="31%" stop-color="#ed2815"/><stop offset="34%" stop-color="#ff5030"/><stop offset="39%" stop-color="#ff3216"/><stop offset="57%" stop-color="#ed210c"/><stop offset="81%" stop-color="#d61106"/><stop offset="96%" stop-color="#e7270b"/><stop offset="99%" stop-color="#ff5b37"/><stop offset="100%" stop-color="#c21104"/></linearGradient>
+<linearGradient id="shellbase" ><stop offset="0%" stop-color="#7a0903"/><stop offset="22%" stop-color="#9b0d01"/><stop offset="35%" stop-color="#e51e08"/><stop offset="90%" stop-color="#ab1209"/><stop offset="100%" stop-color="#cf2008"/></linearGradient>
+<linearGradient id="edge" x2="92%" y2="100%"><stop offset="0%" stop-color="#ffe4c5"/><stop offset="33.33%" stop-color="#ff9970"/><stop offset="66.67%" stop-color="#ff391c"/><stop offset="100%" stop-color="#ff966d"/></linearGradient>
+<linearGradient id="ruby" ><stop offset="0%" stop-color="#6e0804"/><stop offset="25%" stop-color="#fe2e0e"/><stop offset="50%" stop-color="#b40b00"/><stop offset="75%" stop-color="#f34126"/><stop offset="100%" stop-color="#6a0807"/></linearGradient>
+<linearGradient id="rim" x2="92%" y2="100%"><stop offset="0%" stop-color="#fff8eb"/><stop offset="49%" stop-color="#ffa285"/><stop offset="100%" stop-color="#c3280b"/></linearGradient>
+<g id="mark" fill="#fff">
+<path d="M22 193V92H0V53H22V49Q22 0 78 0H107V39H86Q71 39 71 53H107V92H71V193Z"/>
+<path d="M113 53H162V132Q162 155 182 155Q206 155 206 125V53H255V193H208V175Q193 197 160 197Q113 197 113 141Z"/>
+<path d="M268 53H395V88L332 153H396V193H265V159L329 92H268Z"/>
+<path d="M409 0H458V193H409Z M476 53H525V193H476Z M543 0H592V101L631 53H690L637 112L692 193H634L602 144L592 155V193H543Z"/>
+<circle cx="500.5" cy="17" r="24" fill="#ff482d" class="dot"/>
+</g>
+<g id="command" transform="translate(-1144 -190)">
+<g class="cap">
+<path d="M936.49 174.67L936.54 172.77L937.05 170.96L938.01 169.22L939.42 167.56L941.29 165.99L943.62 164.49L946.4 163.07L949.64 161.73L1180.86 74.95L1184.27 73.8L1187.55 72.95L1190.71 72.39L1193.74 72.12L1196.66 72.15L1199.45 72.48L1202.12 73.1L1204.67 74.02L1207.1 75.24L1209.4 76.75L1211.59 78.56L1213.65 80.66L1347.15 230.96L1348.92 233.17L1350.24 235.31L1351.1 237.36L1351.51 239.33L1351.51 253.33L1351.46 255.23L1350.95 257.04L1349.99 258.78L1348.58 260.44L1346.71 262.01L1344.38 263.51L1341.6 264.93L1338.36 266.27L1107.14 353.05L1103.73 354.2L1100.45 355.05L1097.29 355.61L1094.26 355.88L1091.34 355.85L1088.55 355.52L1085.88 354.9L1083.33 353.98L1080.9 352.76L1078.6 351.25L1076.41 349.44L1074.35 347.34L940.85 197.04L939.08 194.83L937.76 192.69L936.9 190.64L936.49 188.67Z" fill="url(#black)"/>
+<g transform="matrix(.866025 -.325 .5 .562917 1144 207)" >
+<path d="M-133.5 -157.5H133.5q24 0 24 24V133.5q0 24 -24 24H-133.5q-24 0 -24 -24V-133.5q0 -24 24 -24Z" fill="url(#ruby)" stroke="url(#ruby)" stroke-width="3"/>
+</g>
+<path d="M913.86 159.36L913.92 157.15L914.51 155.03L915.63 153L917.28 151.07L919.46 149.23L922.17 147.48L925.42 145.83L929.19 144.26L1183.81 48.71L1187.78 47.37L1191.6 46.37L1195.29 45.72L1198.83 45.41L1202.23 45.45L1205.49 45.83L1208.61 46.56L1211.58 47.63L1214.41 49.05L1217.1 50.81L1219.65 52.92L1222.05 55.38L1369.05 220.87L1371.12 223.45L1372.66 225.94L1373.66 228.34L1374.14 230.64L1374.08 232.85L1372.67 244.77L1372.13 246.73L1371.09 248.61L1369.55 250.41L1367.53 252.12L1365.01 253.74L1361.99 255.28L1358.49 256.73L1103.01 352.6L1099.32 353.85L1095.77 354.78L1092.35 355.39L1089.06 355.67L1085.9 355.64L1082.87 355.28L1079.98 354.61L1077.22 353.61L1074.59 352.29L1072.09 350.66L1069.73 348.7L1067.49 346.42L919.99 180.36L918.07 177.96L916.65 175.65L915.71 173.43L915.27 171.29Z" fill="url(#shellbase)"/>
+<path d="M913.86 164.36L913.92 162.15L914.51 160.03L915.63 158L917.28 156.07L919.46 154.23L981.17 102.36L984.95 99.93L989.47 97.62L994.73 95.44L1159.27 33.69L1164.8 31.82L1170.13 30.43L1175.27 29.52L1180.2 29.09L1184.94 29.14L1189.48 29.68L1193.82 30.69L1197.96 32.18L1201.91 34.16L1205.65 36.62L1209.2 39.55L1212.55 42.97L1307.55 149.93L1369.05 225.87L1371.12 228.45L1372.66 230.94L1373.66 233.34L1374.14 235.64L1374.08 237.85L1373.49 239.97L1372.37 242L1370.72 243.93L1368.54 245.77L1365.83 247.52L1362.58 249.17L1358.81 250.74L1104.19 346.29L1100.22 347.63L1096.4 348.63L1092.71 349.28L1089.17 349.59L1085.77 349.55L1082.51 349.17L1079.39 348.44L1076.42 347.37L1073.59 345.95L1070.9 344.19L1068.35 342.08L1065.95 339.62L918.95 174.13L916.88 171.55L915.34 169.06L914.34 166.66Z" fill="url(#shell)"/>
+<g transform="matrix(.866025 -.325 .5 .562917 1144 140)" >
+<path d="M-95 -134H95q39 0 39 39V95q0 39 -39 39H-95q-39 0 -39 -39V-95q0 -39 39 -39Z" fill="url(#top)" stroke="url(#edge)" stroke-width="2.4"/>
+</g>
+<g transform="matrix(.866025 -.325 .5 .562917 1144 138)" >
+<path d="M-95.5 -129.5H95.5q34 0 34 34V95.5q0 34 -34 34H-95.5q-34 0 -34 -34V-95.5q0 -34 34 -34Z" fill="url(#top)" stroke="url(#rim)" stroke-width="1.8"/>
+</g>
+<g transform="matrix(.866025 -.325 .5 .562917 1144 138)" stroke-linejoin="round">
+<g transform="translate(1 3)" >
+<path d="M-38 -38H38V38H-38ZM-38 -38V-63A25 25 0 1 0 -63 -38ZM38 -38H63A25 25 0 1 0 38 -63ZM38 38V63A25 25 0 1 0 63 38ZM-38 38H-63A25 25 0 1 0 -38 63Z" fill="none" stroke="#aa1909" stroke-width="17" opacity="0.55"/>
+</g>
+<path d="M-38 -38H38V38H-38ZM-38 -38V-63A25 25 0 1 0 -63 -38ZM38 -38H63A25 25 0 1 0 38 -63ZM38 38V63A25 25 0 1 0 63 38ZM-38 38H-63A25 25 0 1 0 -38 63Z" fill="none" stroke="#fffbeb" stroke-width="16"/>
+</g>
+</g>
+</g>
+<g id="base"><rect x="-54" y="-49" width="108" height="108" rx="26" fill="#0c0c10" stroke="#26262c"/><rect x="-54" y="-54" width="108" height="108" rx="26" fill="url(#tile)" stroke="url(#stroke)" stroke-width="1.5"/></g>
+<g id="code"><use xlink:href="#base"/><path d="M-19-15l-16 15 16 15M19-15L35 0 19 15M8-26L-8 26" fill="none" stroke="#edeef1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="pen"><use xlink:href="#base"/><g transform="rotate(-42)"><path d="M-15 17l-7-15L0-33 22 2 15 17Z" fill="none" stroke="url(#amber)" stroke-width="5" stroke-linejoin="round"/><path d="M0-32V-3M-16 26H16" stroke="url(#amber)" stroke-width="5" stroke-linecap="round"/><circle r="5" fill="#ffb83d"/></g></g>
+<g id="pointer"><rect x="-54" y="-49" width="108" height="108" rx="26" fill="#233bc4"/><rect x="-54" y="-54" width="108" height="108" rx="26" fill="url(#blue)" stroke="#b1d0ff" stroke-width="1.4"/>
+<g transform="translate(-5 -3)" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M-8-26v-8M-8 10v8M-26-8h-8M10-8h8M-21-21l-6-6M5-21l6-6M-21 5l-6 6" fill="none"/><path d="M-5-3l29 13-13 3-4 12Z" stroke-linejoin="round" fill="white"/><path d="M9 10L27 29"/></g></g>
+<g id="shift"><use xlink:href="#base"/><path d="M-14 24V0H-30L0-28 30 0H14V24Z" fill="none" stroke="#d7dbe2" stroke-width="6" stroke-linejoin="round"/></g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="520" height="350" fill="#030305"/>
+
+<ellipse cx="371" cy="67" rx="190" ry="139" fill="url(#warm)"/>
+<ellipse cx="235" cy="35" rx="115" ry="134" fill="url(#cool)"/>
+<g transform="translate(29 28) rotate(-17) scale(0.76)" opacity="0.45"><g class="float" style="animation-delay:-2s"><use xlink:href="#pen"/></g></g>
+<g transform="translate(173 19) rotate(-8) scale(0.78)" opacity="0.5"><g class="float" style="animation-delay:-5s"><use xlink:href="#pointer"/></g></g>
+<g transform="translate(484 96) rotate(16) scale(0.82)" opacity="0.68"><g class="float" style="animation-delay:-3s"><use xlink:href="#code"/></g></g>
+<g transform="translate(269 86) rotate(9) scale(0.49)" opacity="0.35"><g class="float" style="animation-delay:0s"><use xlink:href="#shift"/></g></g>
+<g transform="translate(369 71) rotate(-4) scale(0.284)" opacity="1"><g class="float" style="animation-delay:-1s"><use xlink:href="#command"/></g></g>
+<g transform="translate(394 360) rotate(8) scale(0.74)" opacity="0.35"><g class="float" style="animation-delay:0s"><use xlink:href="#code"/></g></g>
+<use xlink:href="#mark" transform="translate(30 123) scale(.185)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-weight="600" font-size="32" fill="#fbfbff" letter-spacing="-.95">
+<text x="29" y="214">Рисую интерфейсы в Figma</text>
+<text x="29" y="252">и превращаю их</text>
+<text x="29" y="290">в приложения.</text>
+</g>
+
+</g>
+<rect x=".65" y=".65" width="518.7" height="348.7" rx="26.4" stroke="#fff" stroke-opacity=".09" stroke-width="1.3" fill="none"/>
+</svg>
