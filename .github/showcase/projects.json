@@ -1,5 +1,27 @@
 [
   {
+    "slug": "itog",
+    "name": "Итог",
+    "url": "https://github.com/fuzlik/itog",
+    "platform": "macOS 14+ · Universal",
+    "description": [
+      "Собирает протокол из записи,",
+      "заметок или переписки.",
+      "Всё остаётся на вашем Mac."
+    ],
+    "preview": "Главный экран с загрузкой записи и вставкой текста",
+    "colors": [
+      "#5129dc",
+      "#ffc587",
+      "#ff668a"
+    ],
+    "links": {
+      "Скачать DMG ↓": "https://github.com/fuzlik/itog/releases/download/v0.4.1/Itog-0.4.1-universal.dmg",
+      "Установка": "https://github.com/fuzlik/itog#установка",
+      "Справка": "https://github.com/fuzlik/itog/blob/main/docs/guide.md"
+    }
+  },
+  {
     "slug": "keyron-desk",
     "name": "Keyron Desk",
     "url": "https://github.com/fuzlik/keyron-desk",

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="310" viewBox="0 0 1040 310" role="img" aria-labelledby="name description">
 <title id="name">fuzlik</title>
-<desc id="description">Рисую интерфейсы в Figma и превращаю их в приложения.</desc>
+<desc id="description">Рисую интерфейсы в Figma и делаю приложения для Mac.</desc>
 <style>
 @keyframes lift{0%,100%{transform:translateY(4px) rotate(0)}50%{transform:translateY(-9px) rotate(3deg)}}
 @keyframes pulse{0%,44%,65%,100%{fill:#ff482d}52%{fill:#ffc2ac}}
@@ -55,6 +55,8 @@
 <g id="pointer"><rect x="-54" y="-49" width="108" height="108" rx="26" fill="#233bc4"/><rect x="-54" y="-54" width="108" height="108" rx="26" fill="url(#blue)" stroke="#b1d0ff" stroke-width="1.4"/>
 <g transform="translate(-5 -3)" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M-8-26v-8M-8 10v8M-26-8h-8M10-8h8M-21-21l-6-6M5-21l6-6M-21 5l-6 6" fill="none"/><path d="M-5-3l29 13-13 3-4 12Z" stroke-linejoin="round" fill="white"/><path d="M9 10L27 29"/></g></g>
 <g id="shift"><use xlink:href="#base"/><path d="M-14 24V0H-30L0-28 30 0H14V24Z" fill="none" stroke="#d7dbe2" stroke-width="6" stroke-linejoin="round"/></g>
+<radialGradient id="glass" cx="1" cy="1.1" r="1.2"><stop stop-color="#ff615c"/><stop offset=".24" stop-color="#ff8563"/><stop offset=".32" stop-color="#ffdcba"/><stop offset=".37" stop-color="#ffb5cc"/><stop offset=".51" stop-color="#a660ff"/><stop offset=".67" stop-color="#5a37fa"/><stop offset="1" stop-color="#2a1872"/></radialGradient>
+<g id="itog"><rect x="-54" y="-49" width="108" height="108" rx="26" fill="#441ead"/><rect x="-54" y="-54" width="108" height="108" rx="26" fill="url(#glass)" stroke="#d7caff" stroke-opacity=".65" stroke-width="1.5"/><g transform="translate(-36 -31) scale(2.15)" fill="#fff"><path d="M1 22.5 9.6 6.2C10.8 4 13.2 2.6 15.7 2.6H19L6.5 26.3H3.3A2.6 2.6 0 0 1 1 22.5Z"/><path d="M10.1 26.3 22.6 2.6H27L14.5 26.3Z"/><path d="M18 26.3 29.4 4.7a2.1 2.1 0 0 1 2.9 2.8l-8 15.2a6.7 6.7 0 0 1-6.3 3.6Z"/></g></g>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1040" height="310" fill="#030305"/>
@@ -65,14 +67,14 @@
 <g transform="translate(964 30) rotate(-17) scale(1.08)" opacity="0.73"><g class="float" style="animation-delay:-3s"><use xlink:href="#pen"/></g></g>
 <g transform="translate(639 61) rotate(-9) scale(0.96)" opacity="0.82"><g class="float" style="animation-delay:-2s"><use xlink:href="#pointer"/></g></g>
 <g transform="translate(957 246) rotate(15) scale(0.96)" opacity="0.86"><g class="float" style="animation-delay:-6s"><use xlink:href="#code"/></g></g>
-<g transform="translate(682 271) rotate(-14) scale(0.85)" opacity="0.56"><g class="float" style="animation-delay:-5s"><use xlink:href="#shift"/></g></g>
+<g transform="translate(670 241) rotate(-12) scale(0.91)" opacity="1"><g class="float" style="animation-delay:-5s"><use xlink:href="#itog"/></g></g>
 <g transform="translate(806 146) rotate(-5) scale(0.49)" opacity="1"><g class="float" style="animation-delay:-1s"><use xlink:href="#command"/></g></g>
 <g transform="translate(128 339) rotate(17) scale(0.88)" opacity="0.4"><g class="float" style="animation-delay:-2s"><use xlink:href="#pen"/></g></g>
 <g transform="translate(489 319) rotate(11) scale(0.74)" opacity="0.4"><g class="float" style="animation-delay:-7s"><use xlink:href="#code"/></g></g>
 <use xlink:href="#mark" transform="translate(47 59) scale(.204)"/>
 <g font-family="Helvetica Neue,Arial,sans-serif" font-weight="600" font-size="38" fill="#fbfbff" letter-spacing="-1.1">
 <text x="45" y="168">Рисую интерфейсы в Figma</text>
-<text x="45" y="215">и превращаю их в приложения.</text>
+<text x="45" y="215">и делаю приложения для Mac.</text>
 </g>
 
 </g>
